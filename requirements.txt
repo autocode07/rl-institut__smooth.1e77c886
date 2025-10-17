@@ -1,0 +1,7 @@
+matplotlib
+pandas
+numpy
+scipy
+dill
+#oemof
+pyutilib==5.8.0
