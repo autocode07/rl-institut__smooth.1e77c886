@@ -475,7 +475,7 @@ def fitness_function(
     return index, individual
 
 
-class PlottingProcess(mp.Process):
+class PlottingProcess():
     """Process for plotting the intermediate results
 
     Data is sent through (onedirectional) pipe.
